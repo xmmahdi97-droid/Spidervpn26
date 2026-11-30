@@ -21,6 +21,7 @@ jobs:
         run: |
           mkdir -p /tmp/spidervpn
           unzip -q SpiderVPN-Xray-integrated.zip -d /tmp/spidervpn
+          rm -rf /tmp/spidervpn/Spider-vpn-main/.github
           cp -a /tmp/spidervpn/Spider-vpn-main/. .
           rm -f SpiderVPN-Xray-integrated.zip
           git config user.name "github-actions[bot]"
