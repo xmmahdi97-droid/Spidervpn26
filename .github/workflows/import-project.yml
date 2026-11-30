@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'SpiderVPN-Xray-integrated.zip'
+      - '.github/workflows/import-project.yml'
 
 permissions:
   contents: write
